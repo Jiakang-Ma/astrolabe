@@ -1,0 +1,92 @@
+[
+  {
+    "id": "JJC-20260310-001",
+    "title": "设计一个任务管理API",
+    "star": "织星者",
+    "org": "星象仪",
+    "state": "Cancelled",
+    "now": "🚫 已取消：求问者从看板cancel",
+    "eta": "-",
+    "block": "求问者从看板cancel",
+    "output": "",
+    "ac": "",
+    "priority": "normal",
+    "templateId": "",
+    "templateParams": {},
+    "flow_log": [
+      {
+        "at": "2026-03-10T15:36:11.253979Z",
+        "from": "求问者",
+        "to": "星象仪",
+        "remark": "启动星轨：设计一个任务管理API"
+      },
+      {
+        "at": "2026-03-10T15:36:11.254019Z",
+        "from": "星象仪调度",
+        "to": "星象仪",
+        "remark": "🧭 进展确认：任务创建"
+      },
+      {
+        "at": "2026-03-10T15:36:11.260603Z",
+        "from": "星象仪调度",
+        "to": "星象仪",
+        "remark": "🧭 已入队派发：Astrolabe → astrolabe（astral-vibe）"
+      },
+      {
+        "at": "2026-03-10T15:36:26.325669Z",
+        "from": "求问者",
+        "to": "星象仪",
+        "remark": "🚫 取消：求问者从看板cancel"
+      },
+      {
+        "at": "2026-03-10T15:36:26.325677Z",
+        "from": "星象仪调度",
+        "to": "星象仪",
+        "remark": "🧭 求问者cancel：求问者从看板cancel"
+      },
+      {
+        "at": "2026-03-10T15:36:33.303760Z",
+        "from": "求问者",
+        "to": "星象仪",
+        "remark": "🚫 取消：求问者从看板cancel"
+      },
+      {
+        "at": "2026-03-10T15:36:33.303770Z",
+        "from": "星象仪调度",
+        "to": "星象仪",
+        "remark": "🧭 求问者cancel：求问者从看板cancel"
+      },
+      {
+        "at": "2026-03-10T15:37:15.537331Z",
+        "from": "星象仪调度",
+        "to": "星象仪",
+        "remark": "🧭 派发成功：astrolabe（astral-vibe）"
+      }
+    ],
+    "updatedAt": "2026-03-10T15:37:15.537341Z",
+    "_scheduler": {
+      "enabled": true,
+      "stallThresholdSec": 180,
+      "maxRetry": 1,
+      "retryCount": 0,
+      "escalationLevel": 0,
+      "autoRollback": true,
+      "lastProgressAt": "2026-03-10T15:36:11.254015Z",
+      "stallSince": null,
+      "lastDispatchStatus": "success",
+      "snapshot": {
+        "state": "Cancelled",
+        "org": "星象仪",
+        "now": "🚫 已取消：求问者从看板cancel",
+        "savedAt": "2026-03-10T15:36:33.303733Z",
+        "note": "task-action-before-cancel"
+      },
+      "lastEscalatedAt": null,
+      "lastDispatchAt": "2026-03-10T15:37:15.537286Z",
+      "lastDispatchAgent": "astrolabe",
+      "lastDispatchTrigger": "astral-vibe",
+      "lastDispatchError": ""
+    },
+    "_prev_state": "Cancelled"
+  }
+]

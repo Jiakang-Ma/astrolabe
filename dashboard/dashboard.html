@@ -860,12 +860,8 @@
     const SL = { 'Astrolabe': '星象分拣', 'Starweaver': '星命编织', 'Mirror': '镜灵审议', 'Assigned': '星轨就绪', 'Doing': '执星执行', 'Review': '审议归核', 'Done': '大德归位', 'Blocked': '轨道阻塞', 'Cancelled': '星命终结' };
     const TPLS = [
       { id: 'tpl-wr', name: '周报生成', emoji: '📝', desc: '基于本周看板数据，自动生成结构化周报', prompt: '生成本周周报' },
-      { id: 'tpl-cr', name: '代码审查', emoji: '🔍', desc: '对指定 [路径/文件] 进行质量审查', prompt: '审查 [路径/文件] 的代码质量与逻辑缺陷' },
-      { id: 'tpl-sa', name: '安全审计', emoji: '🛡️', desc: '对 [模块] 进行全量漏洞扫描与风险评估', prompt: '执行 [模块/路径] 的全量安全审计与权限逻辑检查' },
-      { id: 'tpl-tr', name: '技术预研', emoji: '📚', desc: '调研 [新技术] 的接入方案与可行性', prompt: '调研 [新技术] 的接入方案，分析与当前架构的兼容性' },
-      { id: 'tpl-ed', name: '故障诊断', emoji: '🚑', desc: '分析 [特定模块] 的最近错误日志', prompt: '分析最近 1 小时的日志，定位并尝试修复 [模块/文件名] 的 Bug' },
-      { id: 'tpl-dp', name: '文档重构', emoji: '✍️', desc: '对 [路径/文件] 进行专业级重写润色', prompt: '对 [路径/文件] 进行专业化重构，提升技术深度与易读性' },
-      { id: 'tpl-ad', name: 'API 设计', emoji: '⚡', desc: '设计 [功能] 的 RESTful 接口协议', prompt: '为 [功能模块] 设计一套 RESTful API 接口标准' }
+      { id: 'tpl-cr', name: '代码审查', emoji: '🔍', desc: '对指定代码进行质量审查与安全检测', prompt: '审查最近提交的代码' },
+      { id: 'tpl-ad', name: 'API 设计', emoji: '⚡', desc: '从需求描述到 RESTful API 实现', prompt: '设计一个任务管理API' }
     ];
     function esc(s) { return s ? String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') : ''; }
     async function fj(u) { return fetch(u).then(r => r.json()); }
@@ -909,44 +905,7 @@
     async function triggerMorning() { toast('能量聚焦中...', 'ok'); await pj(API + '/api/scheduler-scan', { manual: true, type: 'morning' }); setTimeout(loadMorn, 2000); }
     async function runGlobalScan() { toast('全站轨道校准中...', 'ok'); await pj(API + '/api/scheduler-scan', {}); loadAll(); }
     async function act(id, a) { if (confirm('确认执行此星象操作？')) { await pj(API + '/api/task-action', { taskId: id, action: a }); loadAll(); closeModal(); } }
-    async function launch(id) {
-      const t = TPLS.find(x => x.id === id);
-      if (!t) return;
-      // 提取占位符
-      const placeholders = [...t.prompt.matchAll(/\[(.*?)\]/g)];
-      let modalHtml = `<div style="font-family:'Orbitron';font-size:11px;color:var(--accent-p);">LAUNCH TEMPLATE</div><h2 style="font-size:22px;margin:8px 0 24px;">${t.emoji} ${t.name}</h2>`;
-
-      if (placeholders.length > 0) {
-        modalHtml += `<div style="margin-bottom:20px;">`;
-        placeholders.forEach((p, i) => {
-          modalHtml += `<div style="margin-bottom:12px;"><label style="font-size:11px;color:var(--text-dim);display:block;margin-bottom:6px;">设定 ${p[1]}</label><input type="text" id="tpl-p-${i}" class="search-input" style="width:100%;background:rgba(255,255,255,0.05);" placeholder="请输入..." oninput="updateTplPreview('${t.id}')"></div>`;
-        });
-        modalHtml += `</div>`;
-      }
-
-      modalHtml += `<div style="font-size:11px;color:var(--text-dim);margin-bottom:8px;">最终星命内容:</div><textarea id="tpl-final" class="search-input" style="width:100%;height:80px;background:rgba(255,255,255,0.02);padding:12px;font-size:13px;resize:none;">${t.prompt}</textarea><div style="display:flex;gap:12px;justify-content:flex-end;margin-top:24px;"><button class="card-action" style="padding:10px 24px;background:var(--accent-c);color:#fff;border-radius:12px;" onclick="confirmLaunch('${t.id}')">启动星轨</button></div>`;
-
-      document.getElementById('modal-content').innerHTML = modalHtml;
-      document.getElementById('modal-box').classList.add('open');
-    }
-    function updateTplPreview(id) {
-      const t = TPLS.find(x => x.id === id);
-      let p = t.prompt;
-      const placeholders = [...t.prompt.matchAll(/\[(.*?)\]/g)];
-      placeholders.forEach((m, i) => {
-        const val = document.getElementById(`tpl-p-${i}`).value || m[0];
-        p = p.replace(m[0], val);
-      });
-      document.getElementById('tpl-final').value = p;
-    }
-    async function confirmLaunch(id) {
-      const prompt = document.getElementById('tpl-final').value;
-      if (!prompt || prompt.includes('[') && !confirm('星命中仍包含未填充的占位符，确认启动？')) return;
-      toast(`正在启动星轨...`, 'ok');
-      await pj(API + '/api/create-task', { title: prompt, org: '织星者' });
-      closeModal();
-      loadAll();
-    }
+    async function launch(id) { const t = TPLS.find(x => x.id === id); toast(`已触发 ${t.name}...`, 'ok'); await pj(API + '/api/create-task', { title: t.prompt, org: '织星者' }); loadAll(); }
   </script>
 </body>
 

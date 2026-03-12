@@ -1,0 +1,251 @@
+{
+  "generatedAt": "2026-03-10 08:29:29",
+  "defaultModel": "codeflow/claude-sonnet-4-6",
+  "knownModels": [
+    {
+      "id": "anthropic/claude-sonnet-4-6",
+      "label": "Claude Sonnet 4.6",
+      "provider": "Anthropic"
+    },
+    {
+      "id": "anthropic/claude-opus-4-5",
+      "label": "Claude Opus 4.5",
+      "provider": "Anthropic"
+    },
+    {
+      "id": "anthropic/claude-haiku-3-5",
+      "label": "Claude Haiku 3.5",
+      "provider": "Anthropic"
+    },
+    {
+      "id": "openai/gpt-4o",
+      "label": "GPT-4o",
+      "provider": "OpenAI"
+    },
+    {
+      "id": "openai/gpt-4o-mini",
+      "label": "GPT-4o Mini",
+      "provider": "OpenAI"
+    },
+    {
+      "id": "openai-codex/gpt-5.3-codex",
+      "label": "GPT-5.3 Codex",
+      "provider": "OpenAI Codex"
+    },
+    {
+      "id": "google/gemini-2.0-flash",
+      "label": "Gemini 2.0 Flash",
+      "provider": "Google"
+    },
+    {
+      "id": "google/gemini-2.5-pro",
+      "label": "Gemini 2.5 Pro",
+      "provider": "Google"
+    },
+    {
+      "id": "copilot/claude-sonnet-4",
+      "label": "Claude Sonnet 4",
+      "provider": "Copilot"
+    },
+    {
+      "id": "copilot/claude-opus-4.5",
+      "label": "Claude Opus 4.5",
+      "provider": "Copilot"
+    },
+    {
+      "id": "github-copilot/claude-opus-4.6",
+      "label": "Claude Opus 4.6",
+      "provider": "GitHub Copilot"
+    },
+    {
+      "id": "copilot/gpt-4o",
+      "label": "GPT-4o",
+      "provider": "Copilot"
+    },
+    {
+      "id": "copilot/gemini-2.5-pro",
+      "label": "Gemini 2.5 Pro",
+      "provider": "Copilot"
+    },
+    {
+      "id": "copilot/o3-mini",
+      "label": "o3-mini",
+      "provider": "Copilot"
+    }
+  ],
+  "agents": [
+    {
+      "id": "astrolabe",
+      "label": "星象仪",
+      "role": "星象仪",
+      "duty": "星命分拣与回奏",
+      "emoji": "🔭",
+      "model": "codeflow/claude-sonnet-4-6",
+      "defaultModel": "codeflow/claude-sonnet-4-6",
+      "workspace": "/Users/majk/.openclaw/workspace-astrolabe",
+      "skills": [],
+      "allowAgents": [
+        "starweaver"
+      ]
+    },
+    {
+      "id": "starweaver",
+      "label": "织星者",
+      "role": "织星者",
+      "duty": "编织星命计划",
+      "emoji": "✨",
+      "model": "codeflow/claude-sonnet-4-6",
+      "defaultModel": "codeflow/claude-sonnet-4-6",
+      "workspace": "/Users/majk/.openclaw/workspace-starweaver",
+      "skills": [],
+      "allowAgents": [
+        "mirror",
+        "marshal"
+      ]
+    },
+    {
+      "id": "mirror",
+      "label": "镜灵",
+      "role": "镜灵",
+      "duty": "审议星命方案",
+      "emoji": "🪞",
+      "model": "codeflow/claude-sonnet-4-6",
+      "defaultModel": "codeflow/claude-sonnet-4-6",
+      "workspace": "/Users/majk/.openclaw/workspace-mirror",
+      "skills": [],
+      "allowAgents": [
+        "starweaver",
+        "marshal"
+      ]
+    },
+    {
+      "id": "marshal",
+      "label": "执星官",
+      "role": "执星官",
+      "duty": "驱动星轨/派发执行",
+      "emoji": "⚔️",
+      "model": "codeflow/claude-sonnet-4-6",
+      "defaultModel": "codeflow/claude-sonnet-4-6",
+      "workspace": "/Users/majk/.openclaw/workspace-marshal",
+      "skills": [],
+      "allowAgents": [
+        "sol",
+        "luna",
+        "mars"
+      ]
+    },
+    {
+      "id": "sol",
+      "label": "太阳",
+      "role": "太阳星",
+      "duty": "技术工程与实现",
+      "emoji": "☀️",
+      "model": "codeflow/claude-sonnet-4-6",
+      "defaultModel": "codeflow/claude-sonnet-4-6",
+      "workspace": "/Users/majk/.openclaw/workspace-sol",
+      "skills": [
+        {
+          "name": "agent-browser",
+          "path": "/Users/majk/.openclaw/workspace-sol/skills/agent-browser/SKILL.md",
+          "exists": true,
+          "description": "name: Agent Browser"
+        },
+        {
+          "name": "feishu-send-media",
+          "path": "/Users/majk/.openclaw/workspace-sol/skills/feishu-send-media/SKILL.md",
+          "exists": true,
+          "description": "飞书发送媒体文件(图片、文件等)的工具。自动处理文件复制、发送和清理。"
+        },
+        {
+          "name": "gog",
+          "path": "/Users/majk/.openclaw/workspace-sol/skills/gog/SKILL.md",
+          "exists": true,
+          "description": "name: gog"
+        },
+        {
+          "name": "self-improving-agent",
+          "path": "/Users/majk/.openclaw/workspace-sol/skills/self-improving-agent/SKILL.md",
+          "exists": true,
+          "description": "name: self-improvement"
+        }
+      ],
+      "allowAgents": [
+        "marshal",
+        "mars"
+      ]
+    },
+    {
+      "id": "luna",
+      "label": "月亮",
+      "role": "月亮星",
+      "duty": "文档调研与分析",
+      "emoji": "🌙",
+      "model": "codeflow/claude-sonnet-4-6",
+      "defaultModel": "codeflow/claude-sonnet-4-6",
+      "workspace": "/Users/majk/.openclaw/workspace-luna",
+      "skills": [
+        {
+          "name": "data-viz",
+          "path": "/Users/majk/.openclaw/workspace-luna/skills/data-viz/SKILL.md",
+          "exists": true,
+          "description": "name: data-viz"
+        },
+        {
+          "name": "document-skills",
+          "path": "/Users/majk/.openclaw/workspace-luna/skills/document-skills/SKILL.md",
+          "exists": true,
+          "description": "name: document-skills"
+        },
+        {
+          "name": "dynamic-data-analyst",
+          "path": "/Users/majk/.openclaw/workspace-luna/skills/dynamic-data-analyst/SKILL.md",
+          "exists": true,
+          "description": "name: Data Analytics"
+        },
+        {
+          "name": "notebooklm-skill",
+          "path": "/Users/majk/.openclaw/workspace-luna/skills/notebooklm-skill/SKILL.md",
+          "exists": true,
+          "description": "name: notebooklm-skill"
+        },
+        {
+          "name": "web-content-fetch",
+          "path": "/Users/majk/.openclaw/workspace-luna/skills/web-content-fetch/SKILL.md",
+          "exists": true,
+          "description": "当需要获取网页内容时,使用多种方法按优先级尝试,直到成功获取可读的markdown内容。"
+        }
+      ],
+      "allowAgents": [
+        "marshal"
+      ]
+    },
+    {
+      "id": "mars",
+      "label": "火星",
+      "role": "火星",
+      "duty": "安全审计与合规",
+      "emoji": "🔴",
+      "model": "codeflow/claude-sonnet-4-6",
+      "defaultModel": "codeflow/claude-sonnet-4-6",
+      "workspace": "/Users/majk/.openclaw/workspace-mars",
+      "skills": [
+        {
+          "name": "find-skills",
+          "path": "/Users/majk/.openclaw/workspace-mars/skills/find-skills/SKILL.md",
+          "exists": true,
+          "description": "name: find-skills"
+        },
+        {
+          "name": "skill-vetter",
+          "path": "/Users/majk/.openclaw/workspace-mars/skills/skill-vetter/SKILL.md",
+          "exists": true,
+          "description": "name: skill-vetter"
+        }
+      ],
+      "allowAgents": [
+        "marshal",
+        "sol"
+      ]
+    }
+  ]
+}

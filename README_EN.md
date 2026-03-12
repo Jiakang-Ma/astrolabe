@@ -21,6 +21,19 @@ Autonomous agents often descend into disjointed chatter and hallucination loops.
 
 **Astrolabe’s philosophy is Alignment, not Management.**
 
+### 💎 Unique Strengths
+- **📡 Resonance-based Alignment**: Tasks are not just "assigned"; they "collapse" into optimal solutions across nodes based on causal logic.
+- **🛡️ Institutional Quality Assurance**: The unique "Mirror" node provides mandatory negative feedback for L3 tasks, eliminating hallucination.
+- **⚡ Peak Dynamic Efficiency**: The L1/L2/L3 triage protocol ensures simple tasks are instant and complex ones are rigorous.
+- **👁️ Transparent Causal Observation**: The Quantum Dashboard shows real-time Token flow, node heartbeats, and execution tracks. No black boxes.
+- **📦 Lightweight Core**: Zero heavy dependencies. The backend is built on standard Python libraries.
+
+### 🛠️ System Requirements
+- **Runtime**: [OpenClaw](https://openclaw.ai) (Core Engine Required)
+- **Language**: Python 3.10+
+- **OS**: macOS / Linux (Recommended)
+
+
 In our worldview, a user’s requirement is a **"Signal"** waiting to be observed. Astrolabe acts as the lens that focuses the scattered waves of latent space.
 
 ---

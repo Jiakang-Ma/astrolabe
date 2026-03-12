@@ -46,19 +46,31 @@ The system is anchored by seven nodes, each maintaining a specific harmonic freq
 
 ---
 
-## 🌠 Phase Shift / Workflow
+## 🌠 The Flow: Adaptive Triage & Dynamic Dispatch
 
-The process of transforming "Noise" into an "Echo":
+Astrolabe operates not on linear logic, but on an adaptive loop driven by **Signal Triage**:
+
+1.  **Signal Capture**: All natural language inputs land at the **🔭 Astrolabe (Triage node)**.
+2.  **Level Assessment**:
+    *   **L1 (Flash)**: Casual chat or simple commands; handled instantly or passed directly to Marshal.
+    *   **L2 (Glance)**: Standard tasks; shortcutted after planning, skipping deep audit.
+    *   **L3 (Deep Vision)**: High-complexity Destinies; must endure the full causal sequence.
+3.  **Causal Loop (L3 Mode)**:
+    *   **✨ Starweaver** deconstructs the request into manageable sub-tasks.
+    *   **🪞 Mirror** acts as negative feedback, auditing for logical collapse and rejecting flawed plans.
+4.  **Dynamic Alignment**: **⚔️ Marshal** identifies the nature of each task (Code/Doc/Security) and precisely aligns them with the correct Execution Stars.
 
 ```mermaid
 graph TD
-    Noise(Input Noise) -->|Capture| Astrolabe[Astrolabe: Perception]
-    Astrolabe -->|Resonate| Starweaver[Starweaver: Pattern Projection]
-    Starweaver -->|Diffract| Mirror{Mirror: Cross-Verification}
-    Mirror -- Logic Drift --> Starweaver
-    Mirror -- Phase Lock --> Marshal[Marshal: Orbital Alignment]
-    Marshal -->|Kinetic| Execution[Execution Triad: Materialization]
-    Execution -->|Fulfillment| Echo(Consonant Echo)
+    Input(Natural Language) --> Astrolabe{🔭 Astrolabe: Triage & Grading}
+    Astrolabe -- L1/L2: Rapid Response --> Marshal
+    Astrolabe -- L3: Deep Vision --> Starweaver[✨ Starweaver: Pattern Planning]
+    Starweaver --> Mirror{🪞 Mirror: Causal Audit}
+    Mirror -- Reject/Redo --> Starweaver
+    Mirror -- Approve --> Marshal[⚔️ Marshal: Orbital Alignment]
+    Marshal --> Sol[☀️ Sol: Engineering]
+    Marshal --> Luna[🌙 Luna: Analysis]
+    Marshal --> Mars[🔴 Mars: Security]
 ```
 
 ---

@@ -44,19 +44,31 @@
 
 ---
 
-## 🌠 相位流转 / Phase Shift
+## 🌠 因果流转：分级分拣与动态驱动 / Dynamics
 
-一个指令从“噪声”变为“回响”的过程：
+Astrolabe 并不是线性执行的，它拥有一个基于 **信号分级 (Triage)** 的自适应回路：
+
+1.  **信号进入**：所有用户输入首先进入 **🔭 星象仪 (Astrolabe)**。
+2.  **分级评估**：
+    *   **L1 (闪念)**：日常指令或闲聊，星象仪直接处理或同步至执行层。
+    *   **L2 (观测)**：标准任务，跳过复杂审计，直接编织后驱动。
+    *   **L3 (深观)**：复杂星命，必须进入完整因果链。
+3.  **链路闭环 (L3 模式)**：
+    *   **✨ 织星者** 将需求坍缩为子任务序列。
+    *   **🪞 镜灵** 扮演负反馈，通过“逻辑自洽性”检查，不合格则封驳重写。
+4.  **动态派发**：**⚔️ 执星官** 根据任务属性（代码/文档/安全），精准对齐执行星位。
 
 ```mermaid
 graph TD
-    Noise(用户噪声) -->|捕获| Astrolabe[星象仪: 信号感知]
-    Astrolabe -->|谐振| Starweaver[织星者: 模式推演]
-    Starweaver -->|衍射| Mirror{镜灵: 交叉验证}
-    Mirror -- 逻辑偏移 --> Starweaver
-    Mirror -- 频率锁定 --> Marshal[执星官: 轨道对齐]
-    Marshal -->|动能| Execution[执行三曜: 现实物化]
-    Execution -->|归位| Echo(共鸣回响)
+    Input(自然语言输入) --> Astrolabe{🔭 星象仪: 识别与分级}
+    Astrolabe -- L1/L2: 快捷响应 --> Marshal
+    Astrolabe -- L3: 复杂深观 --> Starweaver[✨ 织星者: 逻辑编织]
+    Starweaver --> Mirror{🪞 镜灵: 交叉审议}
+    Mirror -- 封驳打回 --> Starweaver
+    Mirror -- 准奏 --> Marshal[⚔️ 执星官: 轨道对齐]
+    Marshal --> Sol[☀️ 太阳: 工程实现]
+    Marshal --> Luna[🌙 月亮: 深度调研]
+    Marshal --> Mars[🔴 火星: 安全审计]
 ```
 
 ---

@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.png" width="100%" alt="Astrolabe Focal Banner">
-</p>
-
 <h1 align="center">🔭 占星术塔 · Astrolabe</h1>
 
 <p align="center">
@@ -14,11 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#-共鸣故事">� 导航故事</a> ·
-  <a href="#-七曜节点">🏛️ 节点架构</a> ·
-  <a href="#-星命相位">� 相位流转</a> ·
-  <a href="#-量子感官">✨ 感官特性</a> ·
-  <a href="README_EN.md">English / 寰宇版</a>
+  <a href="README_EN.md">English / 🌍 Global Edition</a>
 </p>
 
 ---
@@ -41,8 +33,6 @@
 ---
 
 ## 🏛️ 七曜节点 / The Nodes of Resonance
-
-![Starweaver Concept](assets/starweaver_concept.png)
 
 系统由七个具有特定固有频率的节点构成，它们共同维持着因果的稳定性：
 
@@ -104,4 +94,4 @@ python3 dashboard/server.py
 > **"The Orbits are silent, but Cause will find its Effect."**
 
 ---
-[MIT License](LICENSE) | [GitHub](https://github.com/your-username/astrolabe)
+[MIT License](LICENSE) | [GitHub](https://github.com/Jiakang-Ma/astrolabe)

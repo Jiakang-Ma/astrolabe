@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/banner.png" width="100%" alt="Astrolabe Focal Banner">
-</p>
 
 <h1 align="center">🔭 Astrolabe</h1>
 
@@ -13,11 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#-the-story">🌌 The Story</a> ·
-  <a href="#-the-nodes">🏛️ Architecture</a> ·
-  <a href="#-phase-shift">🌠 Workflow</a> ·
-  <a href="#-sensory-features">✨ Features</a> ·
-  <a href="README.md">中文 / Celestial Text</a>
+  <a href="README.md">中文 / Celestial Text Edition</a>
 </p>
 
 ---
@@ -41,7 +34,7 @@ In our worldview, a user’s requirement is a **"Signal"** waiting to be observe
 
 ## 🏛️ The Nodes of Resonance
 
-![Starweaver Concept](assets/starweaver_concept.png)
+
 
 The system is anchored by seven nodes, each maintaining a specific harmonic frequency:
 

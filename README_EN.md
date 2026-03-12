@@ -101,6 +101,30 @@ Nodes communicate via the **JSON Phase Protocol**, ensuring no data loss:
 
 ---
 
+## 📊 Real-world Cases
+
+### 🪐 Case A: Casual Chatter
+- **Input**: "How are the stars today? Write a sci-fi opening about a quantum astrolabe."
+- **Triage**: Weak signal, no engineering deliverable ➔ **Level 0 (Instant Reflection)**.
+- **Action**: Astrolabe (Triage node) resonates and outputs text directly. No orbital tracks needed.
+
+### ⚡ Case B: Quick Task (Glance)
+- **Input**: "Refactor this Python function to async and save it as a .py file."
+- **Triage**: Single goal, direct implementation ➔ **Level 1 (Glance)**.
+- **Action**: Astrolabe ➔ Marshal ➔ **☀️ Sol (Engineering)**. File generated and marked as "Fulfilled."
+
+### 🏛️ Case C: Systemic Project (Vision)
+- **Input**: "Design a distributed task scheduler with a web dashboard and auto-failover."
+- **Triage**: Vague requirements, multi-node synergy, high risk ➔ **Level 3 (Vision)**.
+- **Action**:
+    1. **Astrolabe** manifests a high-energy Destiny.
+    2. **Starweaver** deconstructs it into Architecture, Frontend, and Backend sub-tasks.
+    3. **Mirror** audits the design doc, finds flaws in the failover logic, and **Rejects** for revision.
+    4. **Marshal** drives the execution triad for parallel development and final synthesis.
+
+
+---
+
 ## ✨ Sensory Features
 
 - **📊 Quantum Navigation Chart (Dashboard)**: A **Glassmorphism** dashboard for real-time observation of energy fluctuations (Cost) and life frequencies (Heartbeat) across all nodes.
